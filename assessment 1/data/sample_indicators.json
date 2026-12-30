@@ -1,0 +1,26 @@
+[
+  {
+    "id": "DEMO-001",
+    "type": "ip",
+    "value": "192.0.2.44",
+    "affected_assets": ["AR-05"],
+    "source_reliability": "B",
+    "information_credibility": 2,
+    "confidence": "medium",
+    "first_seen": "2026-01-01T00:00:00Z",
+    "expires_at": "2027-01-01T00:00:00Z",
+    "tlp": "TLP:AMBER"
+  },
+  {
+    "id": "DEMO-002",
+    "type": "domain",
+    "value": "unverified.example",
+    "affected_assets": [],
+    "source_reliability": "F",
+    "information_credibility": 6,
+    "confidence": "low",
+    "first_seen": "2026-01-01T00:00:00Z",
+    "expires_at": "2027-01-01T00:00:00Z",
+    "tlp": "TLP:GREEN"
+  }
+]

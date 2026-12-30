@@ -10,6 +10,22 @@
 
 **NO – do not approve unrestricted production go-live yet.** Approve a bounded, non-disruptive pilot after the prerequisites in Stage 6 are assigned and funded. The design prioritizes clinical availability and medication/data integrity, starts with a small tactical exposure-prioritization product, and uses an in-house analysis workflow supported by trusted sharing communities rather than a costly stand-alone feed. A pilot can proceed once the hospital validates asset ownership, clinical change controls, incident escalation, and safe rollback in tabletop and technical tests.
 
+## Runnable prototype
+
+The accompanying `threat_intel_cli.py` demonstrates two assessment workflows using only the Python standard library: likelihood × impact threat scoring and source/confidence/expiry-aware indicator triage. The prototype is offline and advisory: it never contacts external systems, blocks an indicator, patches a host, or changes clinical-device access. Sample indicators use documentation-only IP/domain values.
+
+From the repository root, with Python 3.9 or newer:
+
+```bash
+python "assessment 1/threat_intel_cli.py" threats
+python "assessment 1/threat_intel_cli.py" threats --zone DMZ
+python "assessment 1/threat_intel_cli.py" score --likelihood 4 --impact 5
+python "assessment 1/threat_intel_cli.py" triage "assessment 1/data/sample_indicators.json" --now 2026-06-01T00:00:00Z
+python -B -m unittest discover -s "assessment 1/tests" -v
+```
+
+The triage result is `REVIEW_REQUIRED`, `HOLD`, or `EXPIRED`; even a high-quality, relevant indicator still requires an owner-approved decision. Input validation rejects unsupported indicators, unknown asset IDs, invalid grades, and timestamps without a timezone. The fixture and in-memory asset IDs are illustrative and must be replaced with an approved asset inventory before operational use.
+
 ## 1. Security requirements and threat profile
 
 ### 1.1 Assumptions and service objectives
