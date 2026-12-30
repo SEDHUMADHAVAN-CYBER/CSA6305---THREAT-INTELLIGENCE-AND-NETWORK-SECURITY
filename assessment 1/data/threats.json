@@ -1,0 +1,92 @@
+[
+  {
+    "id": "TR-01",
+    "name": "Phishing-enabled ransomware reaching clinical systems",
+    "zone": "Clinical VLAN",
+    "asset": "HIS, pharmacy, laboratory, PACS",
+    "likelihood": 4,
+    "impact": 5,
+    "cia": ["A", "I", "C"]
+  },
+  {
+    "id": "TR-02",
+    "name": "Vendor remote-support account or session compromise",
+    "zone": "Branch VPN / vendor access",
+    "asset": "IoMT, PACS, clinical systems",
+    "likelihood": 3,
+    "impact": 5,
+    "cia": ["C", "I", "A"]
+  },
+  {
+    "id": "TR-03",
+    "name": "IoMT compromise or unsafe device configuration",
+    "zone": "IoMT",
+    "asset": "Infusion pumps and bedside monitors",
+    "likelihood": 3,
+    "impact": 5,
+    "cia": ["I", "A", "C"]
+  },
+  {
+    "id": "TR-04",
+    "name": "Patient-portal exploitation or denial of service",
+    "zone": "DMZ",
+    "asset": "Patient portal",
+    "likelihood": 4,
+    "impact": 4,
+    "cia": ["A", "C", "I"]
+  },
+  {
+    "id": "TR-05",
+    "name": "Phishing, credential theft, or mailbox abuse",
+    "zone": "Administrative LAN / e-mail",
+    "asset": "Staff identity, e-mail, billing systems",
+    "likelihood": 4,
+    "impact": 4,
+    "cia": ["C", "I", "A"]
+  },
+  {
+    "id": "TR-06",
+    "name": "Lateral movement between guest, admin, and clinical zones",
+    "zone": "Administrative LAN",
+    "asset": "Guest Wi-Fi, administrative LAN, clinical VLANs",
+    "likelihood": 3,
+    "impact": 5,
+    "cia": ["C", "I", "A"]
+  },
+  {
+    "id": "TR-07",
+    "name": "Branch VPN interception or compromised branch endpoint",
+    "zone": "Branch VPN",
+    "asset": "Branch clinic and shared clinical services",
+    "likelihood": 3,
+    "impact": 4,
+    "cia": ["C", "I", "A"]
+  },
+  {
+    "id": "TR-08",
+    "name": "Legacy PACS workstation exploitation",
+    "zone": "Data centre",
+    "asset": "PACS workstation and imaging services",
+    "likelihood": 4,
+    "impact": 4,
+    "cia": ["A", "I", "C"]
+  },
+  {
+    "id": "TR-09",
+    "name": "Passive capture of inadequately protected traffic",
+    "zone": "Guest Wi-Fi",
+    "asset": "Guest, administrative, and clinical traffic",
+    "likelihood": 3,
+    "impact": 4,
+    "cia": ["C"]
+  },
+  {
+    "id": "TR-10",
+    "name": "Security telemetry, backup, or incident-evidence tampering",
+    "zone": "Data centre",
+    "asset": "Security logs, backup repositories, incident evidence",
+    "likelihood": 3,
+    "impact": 4,
+    "cia": ["I", "A"]
+  }
+]
