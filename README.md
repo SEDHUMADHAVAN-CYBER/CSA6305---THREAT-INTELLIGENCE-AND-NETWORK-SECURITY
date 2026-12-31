@@ -7,7 +7,7 @@
 
 **Status:** Completed
 
-The assessment report, supporting Python prototype, sample data, and tests are in the [`assessment 1`](assessment%201/README.md) folder.
+The [assessment report PDF](assessment%201/CSA6305-Threat-Intelligence-Assessment-Sedhu-Madhavan.pdf), source report, supporting Python prototype, sample data, and tests are in the [`assessment 1`](assessment%201/README.md) folder.
 
 Run the threat-register and indicator-triage prototype from the repository root:
 
