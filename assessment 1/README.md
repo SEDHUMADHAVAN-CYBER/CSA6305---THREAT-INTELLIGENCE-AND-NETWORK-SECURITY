@@ -7,6 +7,8 @@
 
 **PDF submission:** [CSA6305 Threat Intelligence Assessment](CSA6305-Threat-Intelligence-Assessment-Sedhu-Madhavan.pdf)
 
+**Stage 6 deliverable:** [Verify, Refine and Decide Deployment](STAGE-6-VERIFICATION.md)
+
 > **Scope and assumptions.** This is a proposed design for the supplied 600-bed hospital scenario, not an audit of a real hospital. No asset inventory, architecture diagrams, incident records, vendor contracts, or control-test evidence were supplied. Targets below are proposed service objectives to be approved with clinical owners and validated against current baselines. Do not treat the illustrative verification walkthrough as evidence of production readiness or regulatory compliance. Legal applicability and commencement dates must be checked with hospital counsel at implementation.
 
 ## Executive decision
